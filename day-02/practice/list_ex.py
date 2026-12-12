@@ -19,3 +19,5 @@ print(len(clouds))
 print(dir(a))
 
 print(list(reversed(a)))
+
+print(clouds.append.__doc__)
