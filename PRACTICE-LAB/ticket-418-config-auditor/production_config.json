@@ -1,0 +1,11 @@
+{
+  "service_name": "payments-api",
+  "replicas": 6,
+  "log_level": "INFO",
+  "db_host": "prod-pg.internal",
+  "db_pool_size": 25,
+  "request_timeout_sec": 30,
+  "feature_new_ledger": false,
+  "stripe_webhook_secret": "",
+  "legacy_debug_mode": "true"
+}

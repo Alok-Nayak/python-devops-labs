@@ -1,0 +1,10 @@
+{
+  "service_name": "payments-api",
+  "replicas": 2,
+  "log_level": "DEBUG",
+  "db_host": "staging-pg.internal",
+  "db_pool_size": 10,
+  "request_timeout_sec": 30,
+  "feature_new_ledger": true,
+  "stripe_webhook_secret": "whsec_stg_12345"
+}
